@@ -1,0 +1,6 @@
+Requires django environement to work, utiliser cmd avect les commandes suivantes
+Python –m venv env_name
+env_name\Scripts\activate
+pip install django
+
+afin de le créer
